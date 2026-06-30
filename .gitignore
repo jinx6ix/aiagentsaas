@@ -115,3 +115,5 @@ temp/
 *.pem
 *.key
 *.crt
+# Sentry Config File
+.env.sentry-build-plugin
